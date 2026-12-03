@@ -1,2 +1,2 @@
 # Burn-Out
-## BURN, FIRE, HOT...
+## Um simples fundo de chamas de ASCII
